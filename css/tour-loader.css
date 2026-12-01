@@ -1,0 +1,61 @@
+#tour-loader {
+    display: none;
+}
+
+html.tour-loading {
+    background: #000;
+    overflow: hidden;
+}
+
+html.tour-loading #tour-loader {
+    display: block;
+    place-items: center;
+    position: fixed;
+    inset: 0;
+    z-index: 2147483647;
+    background: #000;
+    overflow: hidden;
+    opacity: 1;
+    transition: opacity .65s ease;
+}
+
+#tour-loader picture {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+#tour-loader img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    animation: tour-logo-pulse 1.8s ease-in-out infinite alternate;
+}
+
+html.tour-loading #tour-loader.is-leaving {
+    opacity: 0;
+    pointer-events: none;
+}
+
+@keyframes tour-logo-pulse {
+    from {
+        transform: scale(1);
+        filter: brightness(.82);
+    }
+
+    to {
+        transform: scale(1.035);
+        filter: brightness(1.08);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #tour-loader img {
+        animation: none;
+    }
+
+    html.tour-loading #tour-loader {
+        transition: none;
+    }
+}
