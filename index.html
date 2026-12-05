@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="es">
 
@@ -9,7 +8,8 @@
 
     <!-- SEO -->
     <title>Farruko Tour | Conciertos, Fechas y Boletos Oficiales</title>
-    <meta name="description" content="Descubre las próximas fechas del tour de Farruko, ciudades, conciertos y enlaces oficiales para comprar boletos. Consulta también sus presentaciones anteriores.">
+    <meta name="description"
+        content="Descubre las próximas fechas del tour de Farruko, ciudades, conciertos y enlaces oficiales para comprar boletos. Consulta también sus presentaciones anteriores.">
     <meta name="author" content="Farruko">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://farruko.com/">
@@ -22,7 +22,8 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Farruko">
     <meta property="og:title" content="Farruko Tour | Fechas y Boletos Oficiales">
-    <meta property="og:description" content="Descubre las próximas ciudades y fechas del tour de Farruko. Encuentra los enlaces oficiales para comprar tus boletos.">
+    <meta property="og:description"
+        content="Descubre las próximas ciudades y fechas del tour de Farruko. Encuentra los enlaces oficiales para comprar tus boletos.">
     <meta property="og:url" content="https://farruko.com/">
     <meta property="og:image" content="https://farruko.com/assets/images/og-tour.jpg">
     <meta property="og:image:secure_url" content="https://farruko.com/assets/images/og-tour.jpg">
@@ -35,11 +36,12 @@
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Farruko Tour | Fechas y Boletos Oficiales">
-    <meta name="twitter:description" content="Consulta las próximas fechas y conciertos de Farruko y encuentra tus boletos oficiales.">
+    <meta name="twitter:description"
+        content="Consulta las próximas fechas y conciertos de Farruko y encuentra tus boletos oficiales.">
     <meta name="twitter:image" content="https://farruko.com/assets/images/og-tour.jpg">
     <meta name="twitter:image:alt" content="Farruko Tour - Fechas oficiales">
 
-<!-- Google tag manager -->
+    <!-- Google tag manager -->
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KD93HM76"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -95,6 +97,7 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/tour.css">
     <link rel="stylesheet" href="css/tour-loader.css">
+    <link rel="stylesheet" href="css/tour-popup.css">
 
     <!-- Estado inicial del loader -->
     <script>
@@ -107,14 +110,9 @@
     <!-- Loader -->
     <div id="tour-loader" aria-hidden="true">
         <picture>
-            <source
-                media="(max-width: 767px)"
-                srcset="assets/images/intro-mobile.webp">
+            <source media="(max-width: 767px)" srcset="assets/images/intro-mobile.webp">
 
-            <img
-                src="assets/images/intro-desktop.webp"
-                alt=""
-                fetchpriority="high">
+            <img src="assets/images/intro-desktop.webp" alt="" fetchpriority="high">
         </picture>
     </div>
 
@@ -132,18 +130,12 @@
         <!-- Imagen principal -->
         <section class="tour-visual" aria-label="Imagen de Farruko">
             <picture>
-                <source
-                    media="(min-width: 1000px) and (min-aspect-ratio: 7/5)"
+                <source media="(min-width: 1000px) and (min-aspect-ratio: 7/5)"
                     srcset="assets/images/tour-desktop.webp">
 
-                <source
-                    media="(min-width: 601px)"
-                    srcset="assets/images/tour-tablet.webp">
+                <source media="(min-width: 601px)" srcset="assets/images/tour-tablet.webp">
 
-                <img
-                    src="assets/images/tour-mobile.webp"
-                    alt="Farruko"
-                    fetchpriority="high">
+                <img src="assets/images/tour-mobile.webp" alt="Farruko" fetchpriority="high">
             </picture>
         </section>
 
@@ -152,33 +144,19 @@
             <div class="tour-content-inner">
 
                 <div class="tour-tabs" role="tablist" aria-label="Seleccionar fechas">
-                    <button
-                        class="tour-tab is-active"
-                        type="button"
-                        role="tab"
-                        id="tab-upcoming"
-                        aria-selected="true"
+                    <button class="tour-tab is-active" type="button" role="tab" id="tab-upcoming" aria-selected="true"
                         aria-controls="tour-events">
                         PRÓXIMOS
                     </button>
 
-                    <button
-                        class="tour-tab"
-                        type="button"
-                        role="tab"
-                        id="tab-past"
-                        aria-selected="false"
+                    <button class="tour-tab" type="button" role="tab" id="tab-past" aria-selected="false"
                         aria-controls="tour-events">
                         PASADOS
                     </button>
                 </div>
 
                 <!-- Listado de fechas -->
-                <div
-                    id="tour-events"
-                    class="tour-events"
-                    role="tabpanel"
-                    aria-labelledby="tab-upcoming"
+                <div id="tour-events" class="tour-events" role="tabpanel" aria-labelledby="tab-upcoming"
                     aria-live="polite">
                 </div>
 
@@ -197,18 +175,10 @@
             <div class="footer-socials">
 
                 <!-- Instagram -->
-                <a
-                    href="https://www.instagram.com/farruko/?hl=es"
-                    aria-label="Instagram"
-                    target="_blank"
+                <a href="https://www.instagram.com/farruko/?hl=es" aria-label="Instagram" target="_blank"
                     rel="noopener noreferrer">
 
-                    <svg
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="1.7"
-                        stroke-linecap="round"
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
                         stroke-linejoin="round">
 
                         <rect x="2" y="2" width="20" height="20" rx="5"></rect>
@@ -218,14 +188,13 @@
                 </a>
 
                 <!-- Facebook -->
-                <a
-                    href="https://www.facebook.com/Farruko/"
-                    aria-label="Facebook"
-                    target="_blank"
+                <a href="https://www.facebook.com/Farruko/" aria-label="Facebook" target="_blank"
                     rel="noopener noreferrer">
 
                     <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M13.5 22v-9h3l.5-4h-3.5V6.5c0-1.2.4-2 2-2H17V1.1C16.3 1 15.5 1 14.6 1 11.7 1 10 2.8 10 6v3H7v4h3v9h3.5Z"></path>
+                        <path
+                            d="M13.5 22v-9h3l.5-4h-3.5V6.5c0-1.2.4-2 2-2H17V1.1C16.3 1 15.5 1 14.6 1 11.7 1 10 2.8 10 6v3H7v4h3v9h3.5Z">
+                        </path>
                     </svg>
                 </a>
 
@@ -243,42 +212,59 @@
                 -->
 
                 <!-- TikTok -->
-                <a
-                    href="https://www.tiktok.com/@farrukoofficialpr?lang=es"
-                    aria-label="TikTok"
-                    target="_blank"
+                <a href="https://www.tiktok.com/@farrukoofficialpr?lang=es" aria-label="TikTok" target="_blank"
                     rel="noopener noreferrer">
 
                     <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M16.7 2c.2 2.2 1.5 3.7 3.7 3.9v3.7a10 10 0 0 1-3.7-1v6.8a7.3 7.3 0 1 1-7.3-7.4c.4 0 .8 0 1.1.1v3.9a3.6 3.6 0 1 0 2.5 3.4V2h3.7Z"></path>
+                        <path
+                            d="M16.7 2c.2 2.2 1.5 3.7 3.7 3.9v3.7a10 10 0 0 1-3.7-1v6.8a7.3 7.3 0 1 1-7.3-7.4c.4 0 .8 0 1.1.1v3.9a3.6 3.6 0 1 0 2.5 3.4V2h3.7Z">
+                        </path>
                     </svg>
                 </a>
 
                 <!-- YouTube -->
-                <a
-                    href="https://www.youtube.com/@farruko"
-                    aria-label="YouTube"
-                    target="_blank"
+                <a href="https://www.youtube.com/@farruko" aria-label="YouTube" target="_blank"
                     rel="noopener noreferrer">
 
                     <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8ZM10 15.5v-7l6 3.5-6 3.5Z"></path>
+                        <path
+                            d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8ZM10 15.5v-7l6 3.5-6 3.5Z">
+                        </path>
                     </svg>
                 </a>
 
             </div>
 
-            <!--<a class="footer-privacy" href="../index.html#privacy-policy">
-                PRIVACY POLICY
-            </a>-->
+            <a class="footer-privacy" href="https://crm.farruko.com/" target="_blank">
+                SUBSCRIBE
+            </a>
 
         </div>
     </footer>
+
+    <dialog id="tour-popup" aria-labelledby="tour-popup-title" aria-describedby="tour-popup-description">
+        <div class="tour-popup-content">
+            <button type="button" class="tour-popup-close" aria-label="Cerrar" autofocus><svg width="14" height="14"
+                    viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                </svg></button>
+            <span class="tour-popup-kicker">FARRUKO / RESURGE</span>
+            <h2 id="tour-popup-title">Únete a la<br><span>lista oficial</span></h2>
+            <p id="tour-popup-description">Preventas, nuevas fechas, lanzamientos y merch de Farruko, directo a ti y
+                antes que nadie.</p>
+            <a class="tour-popup-cta" href="https://crm.farruko.com/" target="_blank" rel="noopener noreferrer">ÚNETE AHORA <span aria-hidden="true"><svg
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path d="M5 12h14M13 6l6 6-6 6" />
+                    </svg></span></a>
+        </div>
+    </dialog>
 
     <!-- Scripts -->
     <script src="js/shared-menu.js"></script>
     <script src="js/tour-dates.js"></script>
     <script src="js/tour.js"></script>
+    <script src="js/tour-popup.js"></script>
 
 </body>
 
