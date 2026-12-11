@@ -16,7 +16,7 @@ window.FARRUKO_TOUR_DATES = [
   { date: "2027-05-27", city: "ATLANTA, GA", venue: "The Eastern", status: "tickets", url: "https://www.axs.com/events/1664416/farruko-tickets" },
   { date: "2027-05-28", city: "HOUSTON, TX", venue: "Smart Financial Centre", status: "tickets", url: "https://us.atgtickets.com/events/farruko/smart-financial-centre/" },
   { date: "2027-05-29", city: "DALLAS, TX", venue: "Texas Trust CU Theatre", status: "tickets", url: "https://www.axs.com/events/1661458/farruko-tickets" },
-  { date: "2027-06-04", city: "BOGOTÁ, CO", venue: "El Corazón de Bogota Arena", status: "new", url: "https://eventos.tuboleta.com/farruko-resurge-registro-fans" },
+  { date: "2027-06-04", city: "BOGOTÁ, CO", venue: "El Corazón de Bogotá Arena", status: "new", url: "https://eventos.tuboleta.com/farruko-resurge-registro-fans" },
   { date: "2027-06-05", city: "CARACAS, VE", venue: "CCCT", status: "new", url: "https://tuentradaweb.com/eventos/farruko/entradas" },
   /*{ date: "2026-05-08", city: "ORLANDO, FL", venue: "Venue de ejemplo", status: "coming-soon", url: "" },
   { date: "2026-06-15", city: "CHICAGO, IL", venue: "Venue de ejemplo", status: "sold-out", url: "" },
